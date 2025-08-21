@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kuis Matematika – Materi Akar (30 Soal)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <div class="card">
+      <header>
+        <div class="brand">
+          <div class="logo" aria-hidden="true"></div>
+          <div>
+            <h1>Kuis Matematika – Materi Akar</h1>
+            <div class="small muted">30 soal | 4 pilihan | 30 detik per soal</div>
+          </div>
+        </div>
+        <div class="meta">
+          <div class="pill" id="pill-score">Skor: 0</div>
+          <div class="pill" id="pill-progress">0 / 30</div>
+        </div>
+      </header>
+
+      <div class="content">
+        <!-- Intro -->
+        <section id="intro" class="intro">
+          <p><strong>Petunjuk:</strong> Jawab 30 soal pilihan ganda tentang bilangan akar. Materi mencakup penyederhanaan, operasi akar, dan rasionalisasi penyebut. <b>Batas waktu 30 detik per soal</b>. Jika waktu habis, otomatis lanjut.
+          </p>
+          <ul>
+            <li>4 pilihan, 1 jawaban benar.</li>
+            <li>Urutan bisa diacak. Bisa lewati lalu kembali.</li>
+            <li>Ada pembahasan di akhir.</li>
+          </ul>
+          <div class="controls">
+            <button id="btn-start">Mulai Kuis</button>
+            <button id="btn-shuffle" class="btn-secondary">Acak Urutan Soal</button>
+            <button id="btn-reset" class="btn-ghost">Reset</button>
+          </div>
+        </section>
+
+        <!-- Quiz -->
+        <section id="quiz" class="quiz">
+          <div class="status">
+            <div id="status-text">Soal 1 dari 30</div>
+            <div style="flex:1; margin:0 12px;">
+              <div class="bar"><span id="bar"></span></div>
+            </div>
+            <div id="timer" class="pill">⏱ 30 dtk</div>
+          </div>
+
+          <div class="qbox">
+            <div id="qtext" class="qtext">…</div>
+            <div class="qstart"><button id="btn-qstart">Mulai Soal</button></div>
+            <div id="choices" class="choices"></div>
+            <div id="explain" class="explain"></div>
+          </div>
+
+          <div class="nav">
+            <button id="prev" class="btn-secondary">⟵ Sebelumnya</button>
+            <button id="next" disabled>Berikutnya ⟶</button>
+            <button id="skip" class="btn-ghost">Lewati</button>
+            <span class="muted small" id="flag">&nbsp;</span>
+          </div>
+        </section>
+
+        <!-- Result -->
+        <section id="result" class="result">
+          <div class="score-card">
+            <div class="score-line"><span>Total Soal:</span><b id="r-total">30</b></div>
+            <div class="score-line"><span>Benar:</span><b id="r-correct">0</b> <span class="badge good" id="r-c-perc">0%</span></div>
+            <div class="score-line"><span>Salah / Kosong:</span><b id="r-wrong">0</b> <span class="badge bad" id="r-w-perc">0%</span></div>
+            <div class="score-line"><span>Nilai (0–100):</span><b id="r-score">0</b> <span class="badge warn">Kriteria: Pemahaman Dasar</span></div>
+            <div class="controls">
+              <button id="btn-review" class="btn-secondary">Lihat Pembahasan</button>
+              <button id="btn-retry">Coba Lagi</button>
+            </div>
+          </div>
+
+          <details id="review" style="margin-top:16px;">
+            <summary>Ringkasan Jawaban & Pembahasan</summary>
+            <div class="review" id="review-list"></div>
+          </details>
+        </section>
+      </div>
+    </div>
+  </div>
+
+ <script src="script.js"></script>
+</body>
+</html>
